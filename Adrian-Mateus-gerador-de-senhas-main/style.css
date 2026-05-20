@@ -1,0 +1,29 @@
+body{
+background-color: #f8fafd;
+font-family: "Inter" , sans-serif;
+color: #252525;
+padding: 2rem;
+}
+main{
+    max-width: 780px;
+    margin: 0auto;
+    border: 2px solid black;
+}
+
+.topo{
+text-align: center;
+padding-bottom: 3rem;
+
+}
+
+.topo .titulo{
+font-size: 2rem;
+font-weight: bold;
+padding-bottom: 1.5rem;
+
+}
+
+.topo .sub_titulo{
+    font-size: 1.125rem;
+    color: #828282;
+}
